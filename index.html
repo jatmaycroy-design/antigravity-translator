@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Translator | EN ⇄ FI</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>EchoTranslate</h1>
+        <p class="subtitle">Live Voice Translation (EN ⇄ FI)</p>
+
+        <div class="controls">
+            <div class="toggle-container" id="direction-toggle">
+                <span class="lang-label active" id="label-en" data-lang="en-US">English</span>
+                <div class="arrow"><i class="fas fa-right-left"></i></div>
+                <span class="lang-label" id="label-fi" data-lang="fi-FI">Finnish</span>
+            </div>
+        </div>
+
+        <div class="display-area">
+            <div class="box">
+                <span class="box-label">Recognized Text</span>
+                <div class="content" id="original-text"></div>
+            </div>
+
+            <div class="box">
+                <span class="box-label">Translated Text</span>
+                <div class="content" id="translated-text"></div>
+            </div>
+        </div>
+
+        <div class="status-indicator" id="status-msg">Click the mic to start listening</div>
+
+        <div class="mic-button-container">
+            <button class="mic-button" id="mic-btn">
+                <i class="fas fa-microphone"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
